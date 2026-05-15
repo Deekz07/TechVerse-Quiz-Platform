@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>TechVerse Dashboard</title>
+
+    <link rel="stylesheet"
+        href="dashboard.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-brain"></i>
+
+            <h2>TechVerse</h2>
+
+        </div>
+
+
+        <div class="nav-right">
+
+            <p id="welcomeUser">
+                Welcome Back 👋
+            </p>
+
+            <button id="logoutBtn">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- MAIN DASHBOARD -->
+
+    <div class="dashboard-container">
+
+        <!-- LEFT SECTION -->
+
+        <div class="main-section">
+
+            <!-- HERO CARD -->
+
+            <div class="hero-card glass">
+
+                <div class="hero-content">
+
+                    <h1>
+                        Interactive Technical Assessment Platform
+                    </h1>
+
+                    <p>
+                        Practice technical quizzes, track your
+                        performance, and improve your coding skills.
+                    </p>
+
+                    <button class="start-btn">
+                        Start Learning
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CATEGORY SECTION -->
+
+            <h2 class="section-title">
+                Choose Quiz Category
+            </h2>
+
+
+            <div class="categories">
+
+                <!-- WEB -->
+
+                <div class="category-card glass">
+
+                    <i class="fa-solid fa-code"></i>
+
+                    <h3>Web Development</h3>
+
+                    <p>HTML, CSS, JavaScript</p>
+
+                </div>
+
+
+
+                <!-- JAVA -->
+
+                <div class="category-card glass">
+
+                    <i class="fa-brands fa-java"></i>
+
+                    <h3>Java</h3>
+
+                    <p>OOPs, JDBC, Collections</p>
+
+                </div>
+
+
+
+                <!-- PYTHON -->
+
+                <div class="category-card glass">
+
+                    <i class="fa-brands fa-python"></i>
+
+                    <h3>Python</h3>
+
+                    <p>Core Python & Logic</p>
+
+                </div>
+
+
+
+                <!-- AI -->
+
+                <div class="category-card glass">
+
+                    <i class="fa-solid fa-robot"></i>
+
+                    <h3>AI / ML</h3>
+
+                    <p>Machine Learning Basics</p>
+
+                </div>
+
+
+
+                <!-- SQL -->
+
+                <div class="category-card glass">
+
+                    <i class="fa-solid fa-database"></i>
+
+                    <h3>SQL</h3>
+
+                    <p>Queries & Database Concepts</p>
+
+                </div>
+
+
+
+                <!-- APTITUDE -->
+
+                <div class="category-card glass">
+
+                    <i class="fa-solid fa-calculator"></i>
+
+                    <h3>Aptitude</h3>
+
+                    <p>Logical & Quantitative</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- RIGHT SIDEBAR -->
+
+        <div class="sidebar">
+
+            <!-- ANALYTICS -->
+
+            <div class="analytics-card glass">
+
+                <h3>
+                    Performance Overview
+                </h3>
+
+                <div class="analytics-item">
+
+                    <span>Highest Score</span>
+
+                    <strong id="highestScore">0%</strong>
+
+                </div>
+
+                <div class="analytics-item">
+
+                    <span>Quizzes Attempted</span>
+
+                    <strong id="quizAttempted">0</strong>
+
+                </div>
+
+                <div class="analytics-item">
+
+                    <span>Average Accuracy</span>
+
+                    <strong id="averageAccuracy">0%</strong>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- LEADERBOARD -->
+
+            <div class="leaderboard glass">
+
+                <h3>
+                    Leaderboard
+                </h3>
+
+                <ul id="leaderboardList">
+
+</ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<div class="charts-section">
+
+    <div class="chart-card glass">
+
+        <h3>Accuracy Overview</h3>
+
+        <canvas id="accuracyChart"></canvas>
+
+    </div>
+
+
+    <div class="chart-card glass">
+
+        <h3>Performance Trend</h3>
+
+        <canvas id="performanceChart"></canvas>
+
+    </div>
+
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>

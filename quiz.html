@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>TechVerse Quiz</title>
+
+    <link rel="stylesheet"
+        href="quiz.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-brain"></i>
+
+            <h2>TechVerse Quiz</h2>
+
+        </div>
+
+
+        <div class="nav-right">
+
+            <div class="timer-box">
+
+                ⏳ <span id="timer">15</span>s
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- MAIN QUIZ -->
+
+    <div class="quiz-container">
+
+        <!-- LEFT PANEL -->
+
+        <div class="quiz-panel glass">
+
+            <div class="quiz-header">
+
+                <h1 id="quizCategory">
+                    Category
+                </h1>
+
+                <div class="progress-container">
+
+                    <div class="progress-bar"
+                        id="progressBar"></div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- QUESTION -->
+
+            <h2 id="question">
+
+                Question appears here
+
+            </h2>
+
+
+
+            <!-- OPTIONS -->
+
+            <div class="options"
+                id="options">
+
+            </div>
+
+
+
+            <!-- BUTTON -->
+
+            <button id="nextBtn">
+
+                Next Question
+
+            </button>
+
+        </div>
+
+
+
+        <!-- RIGHT SIDEBAR -->
+
+        <div class="sidebar">
+
+            <div class="stats-card glass">
+
+                <h3>Quiz Stats</h3>
+
+                <div class="stat-item">
+
+                    <span>Score</span>
+
+                    <strong id="score">
+                        0
+                    </strong>
+
+                </div>
+
+                <div class="stat-item">
+
+                    <span>Question</span>
+
+                    <strong id="questionNumber">
+                        1 / 5
+                    </strong>
+
+                </div>
+
+                <div class="stat-item">
+
+                    <span>Accuracy</span>
+
+                    <strong id="accuracy">
+                        0%
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="tips-card glass">
+
+                <h3>Tips</h3>
+
+                <p>
+                    Read questions carefully before selecting answers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- RESULT MODAL -->
+
+    <div class="result-modal hidden"
+        id="resultModal">
+
+        <div class="result-card glass">
+
+            <h2>Quiz Completed 🎉</h2>
+
+            <h1 id="finalScore">
+                0%
+            </h1>
+
+            <p id="finalMessage">
+                Great Work!
+            </p>
+
+            <button id="restartBtn">
+
+                Back to Dashboard
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- AUDIO -->
+
+    <audio id="correctSound"
+        src="https://assets.mixkit.co/active_storage/sfx/2000/2000-preview.mp3">
+    </audio>
+
+    <audio id="wrongSound"
+        src="https://assets.mixkit.co/active_storage/sfx/2955/2955-preview.mp3">
+    </audio>
+
+
+
+    <!-- SCRIPTS -->
+
+    <script src="questions.js"></script>
+
+    <script src="quiz.js"></script>
+
+</body>
+
+</html>
